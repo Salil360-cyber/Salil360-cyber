@@ -19,16 +19,16 @@
 @keyframes hline{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 </style><rect width="900" height="430" rx="18" fill="#0D0D0D"/><rect width="900" height="430" rx="18" fill="url(#hdot)"/><rect x="0.75" y="0.75" width="898.5" height="428.5" rx="17.5" fill="none" stroke="url(#hhair)" stroke-width="1.5"/>
 <g class="hin"><text class="hm" x="60" y="44" font-size="12" letter-spacing="2" fill="#9A9A9A">SALIL360-CYBER  /  README.MD</text>
-<circle cx="702" cy="40" r="4" fill="#C8C8C8"/><circle class="hpulse" cx="702" cy="40" r="4" fill="#C8C8C8"/>
-<text class="hm" x="714" y="44" font-size="12" letter-spacing="2" fill="#C8C8C8">OPEN TO DATA ROLES</text></g>
+<circle cx="655" cy="40" r="4" fill="#E5383B"/><circle class="hpulse" cx="655" cy="40" r="4" fill="#E5383B"/>
+<text class="hm" x="667" y="44" font-size="12" letter-spacing="2" fill="#C8C8C8">OPEN TO BA &amp; PM ROLES</text></g>
 <g clip-path="url(#htypec)"><text class="hm" x="60" y="94" font-size="20" fill="#9A9A9A">&gt; Hello, I'm</text></g>
-<rect class="hcaret" x="212" y="78" width="10" height="20" fill="#C8C8C8"/>
+<rect class="hcaret" x="212" y="78" width="10" height="20" fill="#E5383B"/>
 <g clip-path="url(#hnamec)">
  <text class="hd hrise1" x="56" y="208" font-size="104" letter-spacing="1" fill="#F2F2F2">SALIL</text>
  <text class="hd hrise2" x="56" y="304" font-size="104" letter-spacing="1" fill="#C8C8C8">GOKHALE</text>
 </g>
-<rect class="hline" x="60" y="322" width="60" height="3" fill="#C8C8C8"/>
-<g transform="translate(132 332)"><text class="hrole hr0 hb" x="0" y="0" font-size="24" fill="#F2F2F2" style="animation-delay:2.20s">Data Analyst</text><text class="hrole hb" x="0" y="0" font-size="24" fill="#F2F2F2" style="animation-delay:5.20s">Business Analyst</text><text class="hrole hb" x="0" y="0" font-size="24" fill="#F2F2F2" style="animation-delay:8.20s">Risk &amp; AML Analytics</text><text class="hrole hb" x="0" y="0" font-size="24" fill="#F2F2F2" style="animation-delay:11.20s">AI Generalist</text></g>
+<rect class="hline" x="60" y="322" width="60" height="3" fill="#E5383B"/>
+<g transform="translate(132 332)"><text class="hrole hr0 hb" x="0" y="0" font-size="24" fill="#F2F2F2" style="animation-delay:2.20s">Business Analyst</text><text class="hrole hb" x="0" y="0" font-size="24" fill="#F2F2F2" style="animation-delay:5.20s">Project &amp; Product Management</text><text class="hrole hb" x="0" y="0" font-size="24" fill="#F2F2F2" style="animation-delay:8.20s">Data Analyst</text><text class="hrole hb" x="0" y="0" font-size="24" fill="#F2F2F2" style="animation-delay:11.20s">AI Generalist</text></g>
 <text class="hs hin" x="60" y="372" font-size="16" fill="#9A9A9A" style="animation-delay:2.4s">Trained to find signal in noise — first in petri dishes, now in datasets.</text>
 <g class="hin" style="animation-delay:2.7s">
  <circle cx="66" cy="400" r="4" fill="none" stroke="#C8C8C8" stroke-width="1.5"/>
@@ -43,5 +43,5 @@
  </g>
  <rect x="612.75" y="62.75" width="248.5" height="298.5" rx="15.5" fill="none" stroke="url(#hhair)" stroke-width="1.5"/>
  <rect x="628" y="340" width="128" height="30" rx="6" fill="#F2F2F2"/>
- <text class="hm" x="692" y="360" font-size="12" letter-spacing="2" text-anchor="middle" fill="#0D0D0D">DATA × AI</text>
+ <text class="hm" x="692" y="360" font-size="12" letter-spacing="2" text-anchor="middle" fill="#0D0D0D">BA × PM × AI</text>
 </g></svg>

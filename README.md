@@ -22,7 +22,7 @@
 | Project | What it does | Tools | Domain |
 |---|---|---|---|
 | [**ReconDesk**](https://github.com/Salil360-cyber/ReconDesk-Custody-Cash-Stock-Break-Reconciliation) | Custody cash & stock break reconciliation — matches internal records against custodian statements and flags breaks for investigation | Python · Excel | BFSI operations |
-| [**CreditPulse**](https://github.com/Salil360-cyber/CreditPulse-Credit-Risk-Analytics) | End-to-end loan portfolio and credit risk analytics pipeline | SQL · Python · Power BI | Credit risk |
+| [**CreditPulse**](https://github.com/Salil360-cyber/CreditPulse-Credit-Risk-Analytics) | End-to-end loan portfolio and credit risk analytics pipeline | SQL · Python | Credit risk |
 | [**DockCheck**](https://github.com/Salil360-cyber/DockCheck-Shipment-Investigation) | Shipment delay and receiving-discrepancy investigation on supply chain order data | SQL (PostgreSQL) | Logistics |
 
 ![Connect](./assets/connect.svg?v=3)

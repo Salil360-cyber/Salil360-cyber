@@ -1,6 +1,6 @@
 ![Intro](./assets/hero.svg?v=2)
 
-![For recruiters: the 30-second case](./assets/recruiter-brief.svg?v=2)
+![For recruiters: the 30-second case](./assets/recruiter-brief.svg?v=3)
 
 | Open first | What you will find | Role it shows |
 |---|---|---|
@@ -8,6 +8,8 @@
 | [**SwiftSanction**](https://github.com/Salil360-cyber/SwiftSanction-Loan-TAT-BA-Case-Study) | Why only 23.1% of personal loans meet the 72-hour promise (15,000 applications), where the time goes and what to change, with BRD and project plan | Business Analysis |
 | [**CashlessClear**](https://github.com/Salil360-cyber/CashlessClear-Healthcare-BA-Case-Study) | Cashless claim and discharge delays measured against IRDAI timelines (12,000 admissions), with BRD, user stories and UAT cases | Business Analysis |
 | [**PMO Control Tower**](https://github.com/Salil360-cyber/PMO-Control-Tower-BFSI-Healthcare) | Tracks 8 projects worth Rs 530 lakh with SPI / CPI, RAID logs and change control, and finds two "watermelon" projects (green outside, red inside) | Project Management |
+
+<sub>All four case studies use synthetic data for fictional companies. Each README says so at the top.</sub>
 
 ![About](./assets/about-life.svg?v=2)
 
